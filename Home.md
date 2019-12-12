@@ -2,7 +2,6 @@
 
 ## Web design & Programming
 
-```
 GOUNOT Damien | gounot@et.esiea.fr
 
 ### Mise en ligne
