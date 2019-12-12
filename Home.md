@@ -3,24 +3,7 @@
 ## Web design & Programming
 
 ```
-GOUNOT Damien | Nacache Clara
-gounot@et.esiea.fr | nacache@et.esiea.fr
-```
-
-## INDEX
-
-## INDEX
-
-- INDEX
-   - Mise en ligne
-   - Identifiants
-   - Descriptif du projet
-      - Légitimité
-      - Étapes de conception
-      - Réalisation
-      - Déploiement
-   - Difficultés rencontrées
-
+GOUNOT Damien | gounot@et.esiea.fr
 
 ### Mise en ligne
 
